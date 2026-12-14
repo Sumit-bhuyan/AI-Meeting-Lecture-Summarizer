@@ -87,8 +87,8 @@ async def add_security_headers(request: Request, call_next):
         response.headers.setdefault(
             "Content-Security-Policy",
             "default-src 'self'; "
-            "style-src 'self' https://fonts.googleapis.com; "
-            "font-src 'self' https://fonts.gstatic.com; "
+            "style-src 'self'; "
+            "font-src 'self'; "
             "script-src 'self'; "
             "img-src 'self' data:; "
             "media-src 'self' blob:; "
